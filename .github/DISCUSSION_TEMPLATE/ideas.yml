@@ -1,0 +1,28 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is public. Please leave out passwords, keys and customer data.
+  - type: dropdown
+    id: product
+    attributes:
+      label: What is it about?
+      options:
+        - OneCrew OS
+        - RAAIN Guard
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would it solve?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: A rough idea is fine.
+    validations:
+      required: true

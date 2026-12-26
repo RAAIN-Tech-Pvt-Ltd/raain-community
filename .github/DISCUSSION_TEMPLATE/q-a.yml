@@ -1,0 +1,30 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is public. Please leave out passwords, keys and customer data.
+        For a security problem, see [SECURITY.md](https://github.com/RAAIN-Tech-Pvt-Ltd/raain-community/blob/main/SECURITY.md) instead.
+  - type: dropdown
+    id: product
+    attributes:
+      label: What is it about?
+      options:
+        - OneCrew OS
+        - RAAIN Guard
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What are you trying to do, and what happens instead?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Version, setup and what you have tried
+      description: Optional, but it often gets you an answer sooner.
+    validations:
+      required: false
